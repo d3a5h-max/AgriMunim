@@ -1,0 +1,16 @@
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\bin\Debug\net10.0\AgriMunim.Data.deps.json
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\bin\Debug\net10.0\AgriMunim.Data.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\bin\Debug\net10.0\AgriMunim.Data.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\bin\Debug\net10.0\AgriMunim.Core.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\bin\Debug\net10.0\AgriMunim.Core.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.csproj.AssemblyReference.cache
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.AssemblyInfoInputs.cache
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.AssemblyInfo.cs
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.csproj.CoreCompileInputs.cache
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.sourcelink.json
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMuni.7ABFB74B.Up2Date
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\refint\AgriMunim.Data.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\AgriMunim.Data.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\src\AgriMunim.Data\obj\Debug\net10.0\ref\AgriMunim.Data.dll

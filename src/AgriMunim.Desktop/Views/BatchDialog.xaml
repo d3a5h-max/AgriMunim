@@ -1,0 +1,64 @@
+<Window x:Class="AgriMunim.Desktop.Views.BatchDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Add batch" Height="560" Width="520"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource Canvas}">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="ProductLine" Grid.Row="0" Style="{StaticResource SectionTitle}" Margin="0,0,0,10" />
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Batch number" />
+                <TextBox x:Name="BatchNumberBox" MaxLength="40" />
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Manufacture date" />
+                        <DatePicker x:Name="ManufacturePicker" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Expiry date" />
+                        <DatePicker x:Name="ExpiryPicker" />
+                    </StackPanel>
+                </Grid>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Quantity *" />
+                        <TextBox x:Name="QuantityBox" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Cost per unit (Rs)" />
+                        <TextBox x:Name="CostBox" />
+                    </StackPanel>
+                </Grid>
+                <TextBlock Style="{StaticResource Caption}" Margin="0,12,0,0"
+                           Text="A batch without an expiry date is allowed for products that do not expire." />
+            </StackPanel>
+        </ScrollViewer>
+
+        <DockPanel Grid.Row="2" Margin="0,16,0,0">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button Content="Cancel" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0"
+                        Click="OnCancel" IsCancel="True" />
+                <Button Content="Save" Style="{StaticResource PrimaryButton}" Click="OnSave" IsDefault="True" />
+            </StackPanel>
+            <TextBlock x:Name="MessageText" Foreground="{StaticResource Danger}" VerticalAlignment="Center" MaxWidth="300" />
+        </DockPanel>
+    </Grid>
+</Window>

@@ -1,0 +1,14 @@
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.exe
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.deps.json
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.runtimeconfig.json
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\Microsoft.Data.Sqlite.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\SQLitePCLRaw.batteries_v2.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\SQLitePCLRaw.core.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\e_sqlite3.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.Core.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.Data.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.Core.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\payload\AgriMunim.Data.pdb

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "cZ2/0u5SiW8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.data.sqlite\\8.0.11\\microsoft.data.sqlite.8.0.11.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.11\\microsoft.data.sqlite.core.8.0.11.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.6\\sqlitepclraw.bundle_e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.core\\2.1.6\\sqlitepclraw.core.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.6\\sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.6\\sqlitepclraw.provider.e_sqlite3.2.1.6.nupkg.sha512"
+  ],
+  "logs": []
+}

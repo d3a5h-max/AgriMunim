@@ -1,0 +1,91 @@
+<Window x:Class="AgriMunim.Desktop.Views.ProductDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Product" Height="720" Width="560"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource Canvas}">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Product name *" />
+                <TextBox x:Name="NameBox" MaxLength="100" />
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Brand" />
+                <TextBox x:Name="BrandBox" MaxLength="60" />
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Category *" />
+                <ComboBox x:Name="CategoryCombo" IsEditable="True">
+                    <ComboBoxItem Content="Fertiliser" />
+                    <ComboBoxItem Content="Seed" />
+                    <ComboBoxItem Content="Pesticide" />
+                    <ComboBoxItem Content="Herbicide" />
+                    <ComboBoxItem Content="Fungicide" />
+                    <ComboBoxItem Content="Micronutrient" />
+                    <ComboBoxItem Content="Equipment" />
+                    <ComboBoxItem Content="Other" />
+                </ComboBox>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Unit *" />
+                        <ComboBox x:Name="UnitCombo" DisplayMemberPath="Label" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="GST rate *" />
+                        <ComboBox x:Name="RateCombo" />
+                    </StackPanel>
+                </Grid>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="HSN code" />
+                <TextBox x:Name="HsnBox" MaxLength="8" />
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="MRP (Rs)" />
+                        <TextBox x:Name="MrpBox" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Purchase price (Rs)" />
+                        <TextBox x:Name="PurchaseBox" />
+                    </StackPanel>
+                </Grid>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="16" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Grid.Column="0">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Selling price (Rs)" />
+                        <TextBox x:Name="SellingBox" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2">
+                        <TextBlock Style="{StaticResource FieldLabel}" Text="Minimum stock" />
+                        <TextBox x:Name="MinimumBox" Text="0" />
+                    </StackPanel>
+                </Grid>
+                <CheckBox x:Name="RequiresBatchCheck" Content="Track this product in batches with expiry"
+                          IsChecked="True" Margin="0,14,0,0" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <DockPanel Grid.Row="1" Margin="0,16,0,0">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button x:Name="CancelButton" Content="Cancel" Style="{StaticResource SecondaryButton}"
+                        Margin="0,0,10,0" Click="OnCancel" IsCancel="True" />
+                <Button x:Name="SaveButton" Content="Save" Style="{StaticResource PrimaryButton}" Click="OnSave" IsDefault="True" />
+            </StackPanel>
+            <TextBlock x:Name="MessageText" Foreground="{StaticResource Danger}" VerticalAlignment="Center" MaxWidth="330" />
+        </DockPanel>
+    </Grid>
+</Window>

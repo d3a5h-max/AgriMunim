@@ -1,0 +1,205 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Desktop\\AgriMunim.Desktop.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj",
+        "projectName": "AgriMunim.Core",
+        "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj",
+        "packagesPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages",
+        "outputPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\NuGet.Config",
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\feed": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\sdk\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj",
+        "projectName": "AgriMunim.Data",
+        "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj",
+        "packagesPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages",
+        "outputPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\NuGet.Config",
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\feed": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj": {
+                "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\sdk\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Desktop\\AgriMunim.Desktop.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Desktop\\AgriMunim.Desktop.csproj",
+        "projectName": "AgriMunim.Desktop",
+        "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Desktop\\AgriMunim.Desktop.csproj",
+        "packagesPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages",
+        "outputPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Desktop\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\NuGet.Config",
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\feed": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj": {
+                "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Core\\AgriMunim.Core.csproj"
+              },
+              "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj": {
+                "projectPath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\src\\AgriMunim.Data\\AgriMunim.Data.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WPF": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\sdk\\dotnet\\sdk\\8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

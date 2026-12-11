@@ -1,0 +1,67 @@
+<Window x:Class="AgriMunim.Desktop.Views.ExpenseDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Width="480" SizeToContent="Height" MaxHeight="760"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource Canvas}" ShowInTaskbar="False">
+    <Border Style="{StaticResource Card}" Margin="16">
+        <StackPanel>
+            <TextBlock x:Name="Heading" Style="{StaticResource Title}" />
+
+            <Border x:Name="PersonalHint" Background="{StaticResource BrandTint}" CornerRadius="6"
+                    Padding="10" Margin="0,10,0,0" Visibility="Collapsed">
+                <TextBlock x:Name="PersonalHintText" Style="{StaticResource Caption}" />
+            </Border>
+
+            <TextBlock x:Name="AmountLabel" Style="{StaticResource FieldLabel}" Margin="0,14,0,4" />
+            <TextBox x:Name="AmountBox" FontSize="16" Padding="8,6" />
+
+            <Grid Margin="0,12,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel>
+                    <TextBlock x:Name="CategoryLabel" Style="{StaticResource FieldLabel}" Margin="0,0,0,4" />
+                    <ComboBox x:Name="CategoryCombo" DisplayMemberPath="Text" Padding="8,5" />
+                </StackPanel>
+                <Button x:Name="AddCategoryButton" Grid.Column="1" Style="{StaticResource SecondaryButton}"
+                        Margin="8,22,0,0" Padding="10,6" VerticalAlignment="Bottom"
+                        Click="OnShowAddCategory" />
+            </Grid>
+
+            <StackPanel x:Name="AddCategoryPanel" Margin="0,8,0,0" Visibility="Collapsed">
+                <TextBlock x:Name="NewCategoryLabel" Style="{StaticResource FieldLabel}" Margin="0,0,0,4" />
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBox x:Name="NewCategoryBox" Padding="8,6" MaxLength="60" />
+                    <Button x:Name="SaveCategoryButton" Grid.Column="1" Style="{StaticResource SecondaryButton}"
+                            Margin="8,0,0,0" Padding="12,6" Click="OnAddCategory" />
+                </Grid>
+            </StackPanel>
+
+            <TextBlock x:Name="DateLabel" Style="{StaticResource FieldLabel}" Margin="0,12,0,4" />
+            <DatePicker x:Name="DateBox" Padding="6,4" />
+
+            <TextBlock x:Name="MethodLabel" Style="{StaticResource FieldLabel}" Margin="0,12,0,4" />
+            <ComboBox x:Name="MethodCombo" DisplayMemberPath="Text" Padding="8,5" />
+
+            <TextBlock x:Name="DescriptionLabel" Style="{StaticResource FieldLabel}" Margin="0,12,0,4" />
+            <TextBox x:Name="DescriptionBox" Padding="8,6" Height="64" MaxLength="500"
+                     AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" />
+
+            <TextBlock x:Name="ValidationText" Foreground="{StaticResource Danger}" FontSize="12"
+                       Margin="0,10,0,0" TextWrapping="Wrap" Visibility="Collapsed" />
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+                <Button x:Name="CancelButton" Style="{StaticResource SecondaryButton}" Padding="18,8"
+                        Margin="0,0,8,0" Click="OnCancel" IsCancel="True" />
+                <Button x:Name="SaveButton" Style="{StaticResource PrimaryButton}" Padding="18,8"
+                        Click="OnSave" IsDefault="True" />
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

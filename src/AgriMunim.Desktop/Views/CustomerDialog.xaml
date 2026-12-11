@@ -1,0 +1,41 @@
+<Window x:Class="AgriMunim.Desktop.Views.CustomerDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Customer" Height="560" Width="480"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource Canvas}">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <ScrollViewer Grid.Row="0" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Name *" />
+                <TextBox x:Name="NameBox" MaxLength="80" />
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Mobile" />
+                <TextBox x:Name="MobileBox" MaxLength="10" />
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Village / town" />
+                <TextBox x:Name="VillageBox" MaxLength="60" />
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Category" />
+                <ComboBox x:Name="CategoryCombo" IsEditable="True">
+                    <ComboBoxItem Content="Farmer" IsSelected="True" />
+                    <ComboBoxItem Content="Retailer" />
+                    <ComboBoxItem Content="Wholesaler" />
+                    <ComboBoxItem Content="Other" />
+                </ComboBox>
+                <TextBlock Style="{StaticResource FieldLabel}" Text="Notes" />
+                <TextBox x:Name="NotesBox" MaxLength="200" Height="70" TextWrapping="Wrap" AcceptsReturn="True" VerticalContentAlignment="Top" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <DockPanel Grid.Row="1" Margin="0,16,0,0">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button Content="Cancel" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0" Click="OnCancel" IsCancel="True" />
+                <Button Content="Save" Style="{StaticResource PrimaryButton}" Click="OnSave" IsDefault="True" />
+            </StackPanel>
+            <TextBlock x:Name="MessageText" Foreground="{StaticResource Danger}" VerticalAlignment="Center" MaxWidth="250" />
+        </DockPanel>
+    </Grid>
+</Window>

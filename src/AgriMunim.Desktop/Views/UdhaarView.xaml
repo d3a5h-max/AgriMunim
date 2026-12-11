@@ -1,0 +1,79 @@
+<UserControl x:Class="AgriMunim.Desktop.Views.UdhaarView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <DockPanel Grid.Row="0" Margin="0,0,0,12">
+            <StackPanel Orientation="Horizontal" DockPanel.Dock="Right">
+                <Button x:Name="RemindButton" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0" Click="OnRemind" />
+                <Button x:Name="StatementButton" Style="{StaticResource SecondaryButton}" Margin="0,0,10,0" Click="OnStatement" />
+                <Button x:Name="PaymentButton" Style="{StaticResource PrimaryButton}" Click="OnRecordPayment" />
+            </StackPanel>
+            <TextBlock x:Name="Heading" Style="{StaticResource SectionTitle}" VerticalAlignment="Center" />
+        </DockPanel>
+
+        <UniformGrid Grid.Row="1" Rows="1" Columns="4" Margin="0,0,0,12">
+            <Border Style="{StaticResource Card}" Margin="0,0,12,0">
+                <StackPanel>
+                    <TextBlock Text="Total outstanding" Style="{StaticResource Caption}" />
+                    <TextBlock x:Name="OutstandingValue" FontSize="22" FontWeight="SemiBold" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,12,0">
+                <StackPanel>
+                    <TextBlock Text="Overdue" Style="{StaticResource Caption}" />
+                    <TextBlock x:Name="OverdueValue" FontSize="22" FontWeight="SemiBold" Foreground="{StaticResource Danger}" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}" Margin="0,0,12,0">
+                <StackPanel>
+                    <TextBlock Text="Collected today" Style="{StaticResource Caption}" />
+                    <TextBlock x:Name="CollectedValue" FontSize="22" FontWeight="SemiBold" />
+                </StackPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <StackPanel>
+                    <TextBlock Text="Customers in credit" Style="{StaticResource Caption}" />
+                    <TextBlock x:Name="CustomersValue" FontSize="22" FontWeight="SemiBold" />
+                </StackPanel>
+            </Border>
+        </UniformGrid>
+
+        <DockPanel Grid.Row="2" Margin="0,0,0,10">
+            <TextBox x:Name="SearchBox" DockPanel.Dock="Right" Width="260" TextChanged="OnSearchChanged" />
+            <ComboBox x:Name="FilterCombo" Width="200" HorizontalAlignment="Left" SelectionChanged="OnFilterChanged">
+                <ComboBoxItem Content="All customers" IsSelected="True" />
+                <ComboBoxItem Content="Outstanding" />
+                <ComboBoxItem Content="Overdue" />
+                <ComboBoxItem Content="Paid recently" />
+            </ComboBox>
+        </DockPanel>
+
+        <Border Grid.Row="3" Style="{StaticResource Card}" Padding="0">
+            <Grid>
+                <DataGrid x:Name="UdhaarGrid" AutoGenerateColumns="False" IsReadOnly="True"
+                          HeadersVisibility="Column" GridLinesVisibility="Horizontal"
+                          BorderThickness="0" Background="Transparent" RowHeight="34"
+                          SelectionMode="Single" MouseDoubleClick="OnRowDoubleClick"
+                          HorizontalGridLinesBrush="{StaticResource Line}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Customer" Binding="{Binding Name}" Width="*" />
+                        <DataGridTextColumn Header="Mobile" Binding="{Binding Mobile}" Width="130" />
+                        <DataGridTextColumn Header="Outstanding (Rs)" Binding="{Binding OutstandingText}" Width="140" />
+                        <DataGridTextColumn Header="Oldest due" Binding="{Binding OldestDueText}" Width="120" />
+                        <DataGridTextColumn Header="Last payment" Binding="{Binding LastPaymentText}" Width="130" />
+                        <DataGridTextColumn Header="Status" Binding="{Binding StatusText}" Width="110" />
+                    </DataGrid.Columns>
+                </DataGrid>
+                <TextBlock x:Name="EmptyText" Margin="18" VerticalAlignment="Center"
+                           HorizontalAlignment="Center" Style="{StaticResource Caption}" Visibility="Collapsed" />
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

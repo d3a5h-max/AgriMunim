@@ -1,0 +1,6 @@
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\AgriMunim.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\hostpolicy.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\hostfxr.dll
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\AgriMunim.Core.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\AgriMunim.Data.pdb
+C:\Users\krish\OneDrive\Desktop\AI\AgriMunim\dist\singlefile\AgriMunim.exe

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "dgSpecHash": "sOyBAZC+s5s=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\krish\\OneDrive\\Desktop\\AI\\AgriMunim\\tests\\AgriMunim.Tests\\AgriMunim.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.codecoverage\\17.8.0\\microsoft.codecoverage.17.8.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.data.sqlite\\8.0.11\\microsoft.data.sqlite.8.0.11.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.data.sqlite.core\\8.0.11\\microsoft.data.sqlite.core.8.0.11.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.net.test.sdk\\17.8.0\\microsoft.net.test.sdk.17.8.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.netcore.platforms\\1.1.0\\microsoft.netcore.platforms.1.1.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.8.0\\microsoft.testplatform.objectmodel.17.8.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\microsoft.testplatform.testhost\\17.8.0\\microsoft.testplatform.testhost.17.8.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\netstandard.library\\1.6.1\\netstandard.library.1.6.1.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\nuget.frameworks\\6.5.0\\nuget.frameworks.6.5.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.6\\sqlitepclraw.bundle_e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.core\\2.1.6\\sqlitepclraw.core.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.6\\sqlitepclraw.lib.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.6\\sqlitepclraw.provider.e_sqlite3.2.1.6.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit\\2.5.3\\xunit.2.5.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.abstractions\\2.0.3\\xunit.abstractions.2.0.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.analyzers\\1.4.0\\xunit.analyzers.1.4.0.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.assert\\2.5.3\\xunit.assert.2.5.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.core\\2.5.3\\xunit.core.2.5.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.extensibility.core\\2.5.3\\xunit.extensibility.core.2.5.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.extensibility.execution\\2.5.3\\xunit.extensibility.execution.2.5.3.nupkg.sha512",
+    "C:\\Users\\krish\\.mlai\\sessions\\4c2688b0-8745-4ab2-bb1b-a45658be35d8\\home\\.nuget\\packages\\xunit.runner.visualstudio\\2.5.3\\xunit.runner.visualstudio.2.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}
